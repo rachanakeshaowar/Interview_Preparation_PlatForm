@@ -621,10 +621,10 @@
 import { useAuth } from "@clerk/clerk-react";
 import {
   CircleStop,
-  Loader,
+ 
   Mic,
   RefreshCw,
-  Save,
+ 
   Video,
   VideoOff,
   WebcamIcon,
@@ -675,7 +675,7 @@ export const RecordAnswer = ({
   setIsWebCam,
 }: RecordAnswerProps) => {
   const {
-    interimResult,
+    
     isRecording,
     results,
     startSpeechToText,
